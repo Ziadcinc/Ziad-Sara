@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#210d18"><title>Our First Page of 2027 | Ziad & Sara</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700;800&display=swap');
+:root{--wine:#2a0d1c;--wine2:#48152d;--gold:#e5c27a;--cream:#fff6e9;--muted:#d8c3c8}
+*{box-sizing:border-box}body{margin:0;color:var(--cream);font-family:Cairo, sans-serif;background:radial-gradient(ellipse at 50% 0%,#642743 0%,#2a0d1c 45%,#120811 100%);min-height:100vh;overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.22;background-image:radial-gradient(#ffe6a8 1px,transparent 1px);background-size:47px 47px;mask-image:linear-gradient(#000,transparent 90%)}
+.wrap{width:min(920px,92%);margin:auto;padding:38px 0 70px;text-align:center}.eyebrow{color:var(--gold);letter-spacing:3px;font-size:12px}.names{font-family:Amiri,serif;font-size:clamp(48px,10vw,82px);line-height:1.2;margin:8px 0;color:var(--gold);text-shadow:0 4px 25px #0008}.heart{color:#e58b9d}.intro{font-family:Amiri,serif;font-size:clamp(21px,4vw,29px);margin:8px auto 26px;max-width:680px;color:#f9e9df}.panel{background:linear-gradient(145deg,#ffffff12,#ffffff05);border:1px solid #e5c27a55;border-radius:26px;padding:25px 18px;box-shadow:0 20px 70px #0005;backdrop-filter:blur(8px)}.count-label{color:var(--muted);font-size:14px}.countdown{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin:17px 0 10px;direction:ltr}.unit{min-width:75px;padding:12px 10px;border:1px solid #e5c27a66;border-radius:15px;background:#1b0b14aa}.num{display:block;font-size:clamp(27px,6vw,42px);font-weight:800;color:var(--gold);font-variant-numeric:tabular-nums}.unit small{color:#ead8d8;font-size:11px}.hint{font-size:13px;color:var(--muted);margin-top:12px}.photos{display:grid;grid-template-columns:1.2fr 1fr 1fr;gap:12px;margin:28px 0}.photo{margin:0;overflow:hidden;border-radius:18px;border:1px solid #e5c27a66;background:#fff1}.photo img{width:100%;height:260px;object-fit:cover;display:block;transition:transform .6s}.photo:first-child img{object-position:center}.photo:hover img{transform:scale(1.04)}.photo figcaption{padding:9px;color:var(--gold);font-family:Amiri,serif;font-size:19px}.envelope-area{margin:28px auto 0}.envelope{font-size:66px;filter:drop-shadow(0 8px 18px #0007);animation:float 3s ease-in-out infinite}@keyframes float{50%{transform:translateY(-9px)}}button{font-family:Cairo,sans-serif;border:0;border-radius:999px;padding:13px 27px;font-weight:800;font-size:16px;color:#321322;background:linear-gradient(110deg,#f6dfa6,#d5a94f);box-shadow:0 8px 25px #0005;cursor:pointer;margin-top:10px}button:disabled{filter:grayscale(.6);opacity:.55;cursor:not-allowed}.locked{color:var(--muted);font-size:14px}.letter{display:none;text-align:right;margin:28px auto 0;max-width:760px;background:linear-gradient(145deg,#fff9ef,#f4e6d5);color:#442337;border-radius:22px;padding:clamp(22px,5vw,42px);box-shadow:0 20px 60px #0006;animation:appear .9s ease}@keyframes appear{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:none}}.letter h2{text-align:center;font-family:Amiri,serif;color:#8e3b59;font-size:34px;margin:0 0 18px}.letter p{font-family:Amiri,serif;font-size:22px;line-height:2;margin:10px 0}.signature{text-align:left!important;color:#8e3b59;font-weight:bold}.music-note{color:#f0dba9;font-size:12px;margin-top:12px}.footer{color:#cbb1bc;font-size:12px;margin-top:32px}.spark{position:fixed;top:-10px;color:#f5d98f;pointer-events:none;animation:fall linear forwards;z-index:5}@keyframes fall{to{transform:translateY(110vh) rotate(540deg);opacity:0}}
+@media(max-width:620px){.wrap{padding-top:28px}.photos{grid-template-columns:1fr 1fr}.photo:first-child{grid-column:1/-1}.photo img{height:210px}.photo:first-child img{height:270px}.panel{padding:22px 10px}.unit{min-width:65px}}
+</style></head>
+<body><main class="wrap">
+<div class="eyebrow">A LITTLE SURPRISE • NEW YEAR 2027</div>
+<h1 class="names">Ziad <span class="heart">&</span> Sara</h1>
+<p class="intro">«إلى سارة… أجمل حكاية نفسي تكمل معايا كل السنين»</p>
+<section class="panel" aria-live="polite">
+<div class="count-label" id="countLabel">فاضل على بداية سنة جديدة… وسنة أتمنى تكون كلها لينا ❤️</div>
+<div class="countdown" id="countdown">
+<div class="unit"><span class="num" id="days">00</span><small>يوم</small></div><div class="unit"><span class="num" id="hours">00</span><small>ساعة</small></div><div class="unit"><span class="num" id="minutes">00</span><small>دقيقة</small></div><div class="unit"><span class="num" id="seconds">00</span><small>ثانية</small></div>
+</div><div class="hint" id="dateHint">1 يناير 2027 • الساعة 12:00 بعد منتصف الليل بتوقيت مصر</div>
+<div class="envelope-area"><div class="envelope" id="envelope">💌</div><button id="openBtn" disabled>لسه بدري يا سارة ❤️</button><div class="locked" id="lockText">في رسالة مستنياكي… بس ليها معادها.</div></div>
+</section>
+<section class="photos" aria-label="صورنا"><figure class="photo"><img src="assets/couple.jpg" alt="زياد وسارة معًا"><figcaption>أحلى صورة لينا ❤️</figcaption></figure><figure class="photo"><img src="assets/ziad.jpg" alt="زياد"><figcaption>من زياد</figcaption></figure><figure class="photo"><img src="assets/sara.jpg" alt="سارة"><figcaption>لأجمل سارة</figcaption></figure></section>
+<article class="letter" id="letter"><h2>لسارة… حبيبتي ❤️</h2>
+<p>كل سنة وإنتِ طيبة يا سارة، وكل سنة وإنتِ أجمل حاجة في أيامي. مع بداية سنة جديدة، حبيت أول كلام فيها يكون ليكي، وأقولك إن وجودك في حياتي فرق معايا أكتر ما الكلام يقدر يوصف.</p>
+<p>أنا ممتن لكل لحظة حلوة جمعتنا، لكل ضحكة، ولكل ذكرى صغيرة يمكن تعدّي عادي عند الناس، لكنها عندي غالية عشان كانت معاكي. وحتى الأيام الصعبة، نفسي نفضل نعدّيها سوا، بإيد بعض وبقلب واحد.</p>
+<p>مش بوعدك إن كل يوم هيكون مثالي، لكن بوعدك إني أحاول دايمًا أكون سند ليكي، أسمعك، أفهمك، وأختارك كل يوم من جديد. نفسي السنة دي تقرّبنا من أحلامنا، ونفضل بنبني حكايتنا خطوة خطوة، لحد ما كل اللي بنتمناه يبقى حقيقة.</p>
+<p>يا سارة، أنا مش مستني سنة جديدة عشان أحبك أكتر؛ أنا بس مبسوط إن عندي سنة كمان أعيش تفاصيلها معاكي. ربنا يخليكي ليا، ويكتب لنا أيام مليانة راحة وفرحة ورضا.</p>
+<p>كل سنة وإنتِ حبيبتي وخطيبتي وأجمل نصيب… وكل سنة وإحنا سوا. ❤️</p>
+<p class="signature">بحبك،<br>زياد ❤️</p></article>
+<div class="music-note" id="musicNote">الأغنية هتبدأ لما تفتحي الرسالة 🎵</div>
+<div class="footer">Made with love • Ziad to Sara • 2027</div>
+<audio id="song" src="assets/song.mp3" preload="auto"></audio>
+</main>
+<script>
+const target = new Date('2027-01-01T00:00:00+02:00').getTime();
+const $ = id => document.getElementById(id); let unlocked=false; let serverOffset=0; let synced=false;
+// Try to obtain Cairo time from a public time service; fall back to the device clock if unavailable.
+async function syncClock(){try{const r=await fetch('https://timeapi.io/api/Time/current/zone?timeZone=Africa/Cairo',{cache:'no-store'});if(!r.ok)throw Error('time service unavailable');const d=await r.json();const t=Date.parse(d.dateTime);if(!Number.isFinite(t))throw Error('invalid time');serverOffset=t-Date.now();synced=true;}catch(e){synced=false;}}
+function now(){return Date.now()+serverOffset}
+function confetti(){for(let i=0;i<65;i++){const s=document.createElement('span');s.className='spark';s.textContent=['✦','✧','♥','·'][Math.floor(Math.random()*4)];s.style.left=Math.random()*100+'vw';s.style.animationDuration=(3+Math.random()*4)+'s';s.style.fontSize=(10+Math.random()*18)+'px';document.body.appendChild(s);setTimeout(()=>s.remove(),7500)}}
+function tick(){const diff=Math.max(0,target-now());if(diff<=0){unlockReady();$('days').textContent='00';$('hours').textContent='00';$('minutes').textContent='00';$('seconds').textContent='00';return;}const d=Math.floor(diff/86400000),h=Math.floor(diff%86400000/3600000),m=Math.floor(diff%3600000/60000),s=Math.floor(diff%60000/1000);$('days').textContent=String(d).padStart(2,'0');$('hours').textContent=String(h).padStart(2,'0');$('minutes').textContent=String(m).padStart(2,'0');$('seconds').textContent=String(s).padStart(2,'0');}
+function unlockReady(){if(unlocked)return;$('countLabel').textContent='كل سنة وإنتوا مع بعض… السنة الجديدة بدأت! ❤️';$('openBtn').disabled=false;$('openBtn').textContent='افتحي رسالتك يا سارة ❤️';$('lockText').textContent='دلوقتي بقى… الرسالة بقت مستنياكي.';$('envelope').textContent='💝';}
+$('openBtn').addEventListener('click',async()=>{if(now()<target){tick();return;}unlocked=true;$('openBtn').disabled=true;$('openBtn').textContent='كل سنة وإنتِ حبيبتي ❤️';$('lockText').textContent='';$('envelope').textContent='💌';$('letter').style.display='block';$('letter').scrollIntoView({behavior:'smooth',block:'start'});confetti();try{await $('song').play();$('musicNote').textContent='أغنيتنا شغالة… خلي اللحظة دي لينا 🎵';}catch(e){$('musicNote').textContent='اضغطي تشغيل من مشغل الصوت لو الأغنية ما بدأتش تلقائيًا.';$('song').controls=true;}});
+(async()=>{await syncClock();tick();setInterval(tick,250);setInterval(syncClock,60000);})();
+</script></body></html>
